@@ -1,0 +1,6 @@
+- [x] Add header with logo in top right and centered title
+- [x] Apply blue gradient background to the container
+- [x] Modernize the movie card with darker theme, enhanced shadows, and rounded corners
+- [x] Update buttons to use modern colors and styling
+- [x] Adjust typography and spacing for better readability
+- [x] Update modal styling to match modern theme
